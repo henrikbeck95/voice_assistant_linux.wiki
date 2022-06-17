@@ -1,0 +1,1 @@
+# Welcome to the VAL (Voice Assistant for Linux) wiki!
