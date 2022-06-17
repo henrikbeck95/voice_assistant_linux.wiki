@@ -1,6 +1,6 @@
-# About **VAL** project
+# The history of this project
 
-## The history of this project
+## The **VAL** idea...
 
 During the pandemic period I was trying to practice some physical exercises at home. I like to listen some music to get some extra motivation while doing my workout. Based on my experience, using a smartphone while running is not a good idea, accidents may occur. So, I start using an [Alexa]() device.
 
